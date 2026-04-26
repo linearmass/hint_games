@@ -1,0 +1,221 @@
+/* body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+} */
+/* 
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #eef3f8;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hint {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+button {
+  padding: 12px;
+  border-radius: 999px;
+  border: none;
+  background: #ff7a00;
+}
+
+.secondary {
+  background: black;
+  color: #ff7a00;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 420px;
+  margin: auto;
+  background: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  color: #ff7a00;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 8px;
+  background: #ddd;
+  border-radius: 999px;
+}
+
+.active {
+  background: #ff7a00;
+  color: white;
+} */
+
+/* Reset + base */
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #eef3f8;
+}
+
+/* Center the entire app vertically */
+.app {
+  max-width: 420px;
+  margin: auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  padding-bottom: 90px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Hint text */
+.hint {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Inputs (NEW CLEAN STYLE) */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  box-sizing: border-box;
+  background: #f3f6fb;
+  outline: none;
+}
+
+/* Input focus (subtle glow) */
+input:focus {
+  box-shadow: 0 0 0 2px #ff7a00;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: #ff7a00;
+  color: black;
+  cursor: pointer;
+}
+
+/* Secondary button */
+.secondary {
+  background: black;
+  color: #ff7a00;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 420px;
+  margin: auto;
+  background: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  color: #ff7a00;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* Nav items */
+.bottom-nav div {
+  font-size: 20px;
+  opacity: 0.6;
+}
+
+.bottom-nav .active {
+  opacity: 1;
+}
+
+/* Tabs (profile page) */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border-radius: 999px;
+  background: #ddd;
+}
+
+.active {
+  background: #ff7a00;
+  color: white;
+}
+
+.seen-words {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.seen-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.seen-item {
+  opacity: 0.7;
+}
